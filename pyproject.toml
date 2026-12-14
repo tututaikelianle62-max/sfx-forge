@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sfx-forge"
+version = "0.1.0"
+description = "Procedurally synthesize retro arcade game sound effects (WAV) with zero dependencies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Teo" }]
+keywords = ["gamedev", "sound-effects", "sfx", "procedural-audio", "retro", "arcade"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+
+[project.scripts]
+sfx-forge = "sfx_forge.cli:main"
+
+[tool.setuptools]
+packages = ["sfx_forge"]
